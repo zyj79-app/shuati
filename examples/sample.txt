@@ -1,0 +1,22 @@
+[单选]
+题目：下列哪个选项是安卓应用开发语言？
+A. HTML
+B. Kotlin
+C. CSS
+D. SQL
+答案：B
+解析：Kotlin 是 Android 官方支持的开发语言之一。
+
+[多选]
+题目：下列哪些属于安卓常见组件？
+A. Activity
+B. Service
+C. BroadcastReceiver
+D. RecyclerView
+答案：A,B,C
+解析：RecyclerView 是视图组件，不属于四大组件。
+
+[判断]
+题目：Android 是移动操作系统。
+答案：对
+解析：Android 是用于移动设备的操作系统。

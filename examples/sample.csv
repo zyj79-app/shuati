@@ -1,0 +1,4 @@
+name,type,question,option_a,option_b,option_c,option_d,answer,analysis,tags
+示例题库,single,下列哪个选项是安卓应用开发语言？,HTML,Kotlin,CSS,SQL,B,Kotlin 是 Android 官方支持的开发语言之一。,android;语言
+示例题库,multiple,下列哪些属于安卓常见组件？,Activity,Service,BroadcastReceiver,RecyclerView,"A,B,C",RecyclerView 是视图组件，不属于四大组件。,android;组件
+示例题库,boolean,Android 是移动操作系统。,正确,错误,,,对,Android 是用于移动设备的操作系统。,android
